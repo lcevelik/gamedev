@@ -1,0 +1,30 @@
+{
+  "api_key": "77e76ec5-7515-4872-9be5-bfa02961d719",
+  "generated_at": "2026-05-14",
+  "note": "All characters queued at 128px, side view, detailed shading — pure PixelLab, no ComfyUI",
+  "characters": {
+    "npc_brannagh":     "89476ee6-cd93-456b-86a2-7a015213e8a5",
+    "enemy_marrok":     "a630c1c6-9a63-4ced-8276-be329c87ae8c",
+    "player_mira":      "b4870b21-0ce2-4623-9168-b24241987974",
+    "player_inspector": "fdf59dbf-308d-4901-8bad-662ec4ae6fc1",
+    "player_smuggler":  "ab1480c3-3da6-4cdb-9fdb-3112fdf15978",
+    "player_soldier":   "bf742490-8ffd-4550-ac6e-87c684b6ce57",
+    "player_mima":      "e2018103-3d49-4d06-bfaa-b70eda98d7fa",
+    "player_constable": "8b27b355-a14e-4ead-9ff8-2d9ec8bdbf84",
+    "npc_philo":        "1795c106-c155-4b4a-ba47-7c34630d2286",
+    "npc_aofie":        "40f54304-8f18-444a-842f-df0fc5df9af2",
+    "npc_moonshadow":   "49d387da-9613-471c-8ac0-1c0a3e99d387",
+    "npc_mabel":        "fc66bb93-9c62-4da7-b710-8ad4bf5bc991",
+    "npc_tourmaline":   "c1ec2ba7-efb0-46fd-8dca-339d548afcb8",
+    "npc_torin":        "2daec374-46d4-435b-80dc-bd7d9d8b5431",
+    "npc_verity":       "b8ccd7ef-5402-4efe-a83d-41da45c5a94a",
+    "npc_krill":        "a66db174-c7d9-4ede-814d-8e533a3481c6",
+    "npc_bottom":       "c0fe1664-8b7b-4984-873b-e214eea540a6",
+    "npc_crane":        "705c7aef-751e-4c8a-b810-bf86077c5fa3"
+  },
+  "tilesets": {
+    "dark_stone_floor":  "237115fa-913f-4829-836f-751d080974df",
+    "wooden_floor":      "38fc12d9-f858-4723-981e-084a27d408d2",
+    "underground_stone": "8e58e0d4-2470-4a5c-8539-b8b4b52fffdc"
+  }
+}

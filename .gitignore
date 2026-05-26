@@ -1,0 +1,33 @@
+# Godot
+.godot/
+*.import
+*.uid
+*.translation
+
+# Build artifacts
+bin/
+obj/
+*.dll
+*.pdb
+*.exe
+*.sln.DotSettings.user
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Capture/screenshots (large binary files)
+screenshots/
+.capture/
+
+# Claude Code
+.claude/
+
+# Tools output
+tools/*.json
